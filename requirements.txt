@@ -1,0 +1,7 @@
+requests
+pandas
+pyarrow
+minio
+python-dotenv
+boto3
+s3fs
