@@ -35,3 +35,6 @@ def save_silver():
     )
 
     print("Silver layer saved successfully")
+    
+if __name__ == "__main__":
+    save_silver()

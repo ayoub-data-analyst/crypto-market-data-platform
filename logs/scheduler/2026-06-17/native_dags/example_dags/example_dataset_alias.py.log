@@ -1,0 +1,152 @@
+[2026-06-17T23:54:08.761+0000] {processor.py:186} INFO - Started process (PID=108) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:54:08.765+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:54:08.771+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:08.770+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:54:09.939+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_producer', 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_producer', 'dataset_s3_bucket_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:54:10.194+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.193+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.215+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.215+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.230+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.230+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.245+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.245+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.261+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.260+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.277+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.276+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.300+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.300+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.343+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.343+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.370+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.369+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.404+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.404+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.440+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.437+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.463+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.463+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.485+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.484+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.515+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.515+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.556+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.555+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:dataset_s3_bucket_producer
+[2026-06-17T23:54:10.574+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.573+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:dataset_s3_bucket_producer
+[2026-06-17T23:54:10.597+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.596+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:dataset_s3_bucket_producer
+[2026-06-17T23:54:10.615+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.614+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:dataset_s3_bucket_producer
+[2026-06-17T23:54:10.630+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.630+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:dataset_s3_bucket_producer
+[2026-06-17T23:54:10.647+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.647+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:dataset_s3_bucket_producer
+[2026-06-17T23:54:10.661+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.661+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:dataset_s3_bucket_producer
+[2026-06-17T23:54:10.690+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.690+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG:dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.713+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.713+0000] {override.py:1912} INFO - Created Permission View: can edit on DAG:dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.728+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.727+0000] {override.py:1912} INFO - Created Permission View: can read on DAG:dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.744+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.743+0000] {override.py:1912} INFO - Created Permission View: can delete on DAG Run:dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.757+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.756+0000] {override.py:1912} INFO - Created Permission View: can create on DAG Run:dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.774+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.773+0000] {override.py:1912} INFO - Created Permission View: menu access on DAG Run:dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.800+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.799+0000] {override.py:1912} INFO - Created Permission View: can read on DAG Run:dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.803+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.802+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:54:10.842+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.841+0000] {dag.py:3262} INFO - Creating ORM DAG for dataset_s3_bucket_producer
+[2026-06-17T23:54:10.843+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.843+0000] {dag.py:3262} INFO - Creating ORM DAG for dataset_alias_example_alias_consumer
+[2026-06-17T23:54:10.847+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.846+0000] {dag.py:3262} INFO - Creating ORM DAG for dataset_s3_bucket_consumer
+[2026-06-17T23:54:10.850+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.849+0000] {dag.py:3262} INFO - Creating ORM DAG for dataset_alias_example_alias_producer
+[2026-06-17T23:54:10.867+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.867+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:54:10.869+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.868+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:54:10.872+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.871+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:54:10.875+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:10.874+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:54:10.945+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 2.194 seconds
+[2026-06-17T23:54:41.075+0000] {processor.py:186} INFO - Started process (PID=174) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:54:41.077+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:54:41.088+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:41.087+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:54:43.068+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_producer', 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_consumer', 'dataset_s3_bucket_producer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:54:43.119+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:43.118+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:54:43.179+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:43.179+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:54:43.185+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:43.185+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:54:43.189+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:43.189+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:54:43.194+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:54:43.194+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:54:43.240+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 2.180 seconds
+[2026-06-17T23:55:13.495+0000] {processor.py:186} INFO - Started process (PID=244) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:55:13.497+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:55:13.503+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:13.502+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:55:14.592+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_producer', 'dataset_s3_bucket_producer', 'dataset_s3_bucket_consumer', 'dataset_alias_example_alias_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:55:14.641+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:14.641+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:55:14.686+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:14.686+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:55:14.701+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:14.700+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:55:14.707+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:14.705+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:55:14.710+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:14.710+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:55:14.757+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.274 seconds
+[2026-06-17T23:55:45.123+0000] {processor.py:186} INFO - Started process (PID=311) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:55:45.128+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:55:45.146+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:45.146+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:55:46.227+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_producer', 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_producer', 'dataset_s3_bucket_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:55:46.258+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:46.257+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:55:46.294+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:46.294+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:55:46.299+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:46.299+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:55:46.302+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:46.302+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:55:46.306+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:55:46.305+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:55:46.337+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.228 seconds
+[2026-06-17T23:56:16.407+0000] {processor.py:186} INFO - Started process (PID=375) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:56:16.409+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:56:16.414+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:16.414+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:56:18.107+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_producer', 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:56:18.154+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:18.153+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:56:18.190+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:18.189+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:56:18.195+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:18.195+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:56:18.199+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:18.199+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:56:18.203+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:18.203+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:56:18.239+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.843 seconds
+[2026-06-17T23:56:48.634+0000] {processor.py:186} INFO - Started process (PID=438) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:56:48.638+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:56:48.645+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:48.644+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:56:50.615+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_producer', 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:56:50.731+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:50.730+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:56:50.884+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:50.883+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:56:50.897+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:50.896+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:56:50.910+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:50.909+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:56:50.915+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:56:50.914+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:56:51.085+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 2.464 seconds
+[2026-06-17T23:57:21.217+0000] {processor.py:186} INFO - Started process (PID=501) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:57:21.219+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:57:21.223+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:21.222+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:57:21.929+0000] {processor.py:925} INFO - DAG(s) 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_producer', 'dataset_s3_bucket_consumer', 'dataset_alias_example_alias_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:57:21.956+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:21.956+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:57:21.987+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:21.987+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:57:21.992+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:21.991+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:57:21.995+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:21.995+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:57:21.998+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:21.998+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:57:22.029+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 0.822 seconds
+[2026-06-17T23:57:52.586+0000] {processor.py:186} INFO - Started process (PID=565) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:57:52.592+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:57:52.597+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:52.596+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:57:53.661+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_producer', 'dataset_s3_bucket_producer', 'dataset_s3_bucket_consumer', 'dataset_alias_example_alias_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:57:53.749+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:53.749+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:57:53.808+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:53.808+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:57:53.818+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:53.817+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:57:53.823+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:53.823+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:57:53.830+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:57:53.829+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:57:53.892+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.319 seconds
+[2026-06-17T23:58:24.042+0000] {processor.py:186} INFO - Started process (PID=628) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:58:24.050+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:58:24.070+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:24.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:58:24.985+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_consumer', 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_producer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:58:25.028+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:25.028+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:58:25.060+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:25.060+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:58:25.065+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:25.064+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:58:25.068+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:25.068+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:58:25.070+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:25.070+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:58:25.104+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.103 seconds
+[2026-06-17T23:58:55.202+0000] {processor.py:186} INFO - Started process (PID=699) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:58:55.204+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:58:55.211+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:55.209+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:58:56.549+0000] {processor.py:925} INFO - DAG(s) 'dataset_s3_bucket_producer', 'dataset_s3_bucket_consumer', 'dataset_alias_example_alias_producer', 'dataset_alias_example_alias_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:58:56.617+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:56.615+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:58:56.726+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:56.725+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:58:56.742+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:56.742+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:58:56.748+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:56.747+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:58:56.752+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:58:56.752+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:58:56.809+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.618 seconds
+[2026-06-17T23:59:27.845+0000] {processor.py:186} INFO - Started process (PID=764) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:59:27.847+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:59:27.857+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:59:27.855+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:59:28.899+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_producer', 'dataset_s3_bucket_consumer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:59:28.928+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:59:28.927+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-17T23:59:28.958+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:59:28.958+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-17T23:59:28.963+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:59:28.963+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-17T23:59:28.968+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:59:28.968+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-17T23:59:28.970+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:59:28.970+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-17T23:59:29.004+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.170 seconds
+[2026-06-17T23:59:59.190+0000] {processor.py:186} INFO - Started process (PID=839) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-17T23:59:59.191+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py for tasks to queue
+[2026-06-17T23:59:59.196+0000] {logging_mixin.py:190} INFO - [2026-06-17T23:59:59.195+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-18T00:00:00.068+0000] {processor.py:925} INFO - DAG(s) 'dataset_alias_example_alias_consumer', 'dataset_s3_bucket_consumer', 'dataset_s3_bucket_producer', 'dataset_alias_example_alias_producer' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py
+[2026-06-18T00:00:00.110+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:00.109+0000] {dag.py:3239} INFO - Sync 4 DAGs
+[2026-06-18T00:00:00.146+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:00.144+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_consumer to None, run_after=None
+[2026-06-18T00:00:00.153+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:00.153+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_alias_example_alias_producer to None, run_after=None
+[2026-06-18T00:00:00.157+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:00.156+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_consumer to None, run_after=None
+[2026-06-18T00:00:00.160+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:00.160+0000] {dag.py:4180} INFO - Setting next_dagrun for dataset_s3_bucket_producer to None, run_after=None
+[2026-06-18T00:00:01.028+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_dataset_alias.py took 1.848 seconds

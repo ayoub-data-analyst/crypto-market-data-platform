@@ -1,0 +1,84 @@
+[2026-06-18T00:00:18.645+0000] {processor.py:186} INFO - Started process (PID=878) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:00:18.647+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:00:18.652+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:18.651+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:00:18.669+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:00:18.701+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:18.701+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:00:18.718+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:18.718+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:00:18.742+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.107 seconds
+[2026-06-18T00:00:48.990+0000] {processor.py:186} INFO - Started process (PID=942) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:00:48.991+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:00:48.996+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:48.995+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:00:49.009+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:00:49.037+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:49.036+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:00:49.054+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:00:49.054+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:00:49.082+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.099 seconds
+[2026-06-18T00:01:19.708+0000] {processor.py:186} INFO - Started process (PID=1006) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:01:19.710+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:01:19.717+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:01:19.717+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:01:19.740+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:01:19.781+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:01:19.781+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:01:19.805+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:01:19.805+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:01:19.837+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.144 seconds
+[2026-06-18T00:01:50.208+0000] {processor.py:186} INFO - Started process (PID=1075) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:01:50.209+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:01:50.214+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:01:50.214+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:01:50.227+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:01:50.256+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:01:50.256+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:01:50.275+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:01:50.275+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:01:50.315+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.119 seconds
+[2026-06-18T00:02:20.785+0000] {processor.py:186} INFO - Started process (PID=1137) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:02:20.788+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:02:20.793+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:02:20.792+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:02:20.817+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:02:20.879+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:02:20.879+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:02:20.927+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:02:20.927+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:02:20.961+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.187 seconds
+[2026-06-18T00:02:52.233+0000] {processor.py:186} INFO - Started process (PID=1199) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:02:52.236+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:02:52.241+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:02:52.240+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:02:52.261+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:02:52.296+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:02:52.295+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:02:52.318+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:02:52.318+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:02:52.352+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.130 seconds
+[2026-06-18T00:03:22.753+0000] {processor.py:186} INFO - Started process (PID=1262) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:03:22.755+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:03:22.762+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:03:22.761+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:03:22.783+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:03:22.846+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:03:22.846+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:03:22.884+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:03:22.884+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:03:22.924+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.193 seconds
+[2026-06-18T00:03:54.223+0000] {processor.py:186} INFO - Started process (PID=1325) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:03:54.226+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:03:54.232+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:03:54.231+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:03:54.261+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:03:54.329+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:03:54.328+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:03:54.365+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:03:54.364+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:03:54.435+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.237 seconds
+[2026-06-18T00:04:25.527+0000] {processor.py:186} INFO - Started process (PID=1389) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:04:25.529+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:04:25.534+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:04:25.533+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:04:25.554+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:04:25.592+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:04:25.591+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:04:25.618+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:04:25.618+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:04:25.658+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.138 seconds
+[2026-06-18T00:04:56.230+0000] {processor.py:186} INFO - Started process (PID=1451) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:04:56.231+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:04:56.235+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:04:56.234+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:04:56.247+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:04:56.276+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:04:56.275+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:04:56.294+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:04:56.294+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:04:56.329+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.107 seconds
+[2026-06-18T00:05:27.010+0000] {processor.py:186} INFO - Started process (PID=1514) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:05:27.011+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:05:27.018+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:05:27.017+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:05:27.038+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:05:27.100+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:05:27.099+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:05:27.151+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:05:27.150+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:05:27.237+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.242 seconds
+[2026-06-18T00:05:57.704+0000] {processor.py:186} INFO - Started process (PID=1576) to work on /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:05:57.739+0000] {processor.py:914} INFO - Processing file /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py for tasks to queue
+[2026-06-18T00:05:57.764+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:05:57.761+0000] {dagbag.py:588} INFO - Filling up the DagBag from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:05:57.855+0000] {processor.py:925} INFO - DAG(s) 'example_short_circuit_decorator' retrieved from /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py
+[2026-06-18T00:05:58.005+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:05:58.005+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-06-18T00:05:58.057+0000] {logging_mixin.py:190} INFO - [2026-06-18T00:05:58.053+0000] {dag.py:4180} INFO - Setting next_dagrun for example_short_circuit_decorator to None, run_after=None
+[2026-06-18T00:05:58.137+0000] {processor.py:208} INFO - Processing /home/airflow/.local/lib/python3.12/site-packages/airflow/example_dags/example_short_circuit_decorator.py took 0.464 seconds

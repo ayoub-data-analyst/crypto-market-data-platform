@@ -1,0 +1,105 @@
+[2026-06-18T00:11:51.856+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-06-18T00:11:51.898+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_pipeline.bronze_ingestion manual__2026-06-18T00:11:42.692679+00:00 [queued]>
+[2026-06-18T00:11:51.945+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_pipeline.bronze_ingestion manual__2026-06-18T00:11:42.692679+00:00 [queued]>
+[2026-06-18T00:11:51.947+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 1
+[2026-06-18T00:11:52.252+0000] {taskinstance.py:2890} INFO - Executing <Task(BashOperator): bronze_ingestion> on 2026-06-18 00:11:42.692679+00:00
+[2026-06-18T00:11:52.264+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=107) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-18T00:11:52.268+0000] {standard_task_runner.py:72} INFO - Started process 109 to run task
+[2026-06-18T00:11:52.270+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'crypto_pipeline', 'bronze_ingestion', 'manual__2026-06-18T00:11:42.692679+00:00', '--job-id', '4', '--raw', '--subdir', 'DAGS_FOLDER/crypto_pipeline_dag.py', '--cfg-path', '/tmp/tmpxriaxl6i']
+[2026-06-18T00:11:52.274+0000] {standard_task_runner.py:105} INFO - Job 4: Subtask bronze_ingestion
+[2026-06-18T00:11:52.408+0000] {task_command.py:467} INFO - Running <TaskInstance: crypto_pipeline.bronze_ingestion manual__2026-06-18T00:11:42.692679+00:00 [running]> on host 78bf5ec4a6b6
+[2026-06-18T00:11:52.687+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='crypto_pipeline' AIRFLOW_CTX_TASK_ID='bronze_ingestion' AIRFLOW_CTX_EXECUTION_DATE='2026-06-18T00:11:42.692679+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-18T00:11:42.692679+00:00'
+[2026-06-18T00:11:52.700+0000] {logging_mixin.py:190} INFO - Task instance is in running state
+[2026-06-18T00:11:52.701+0000] {logging_mixin.py:190} INFO -  Previous state of the Task instance: queued
+[2026-06-18T00:11:52.704+0000] {logging_mixin.py:190} INFO - Current task name:bronze_ingestion state:running start_date:2026-06-18 00:11:51.899680+00:00
+[2026-06-18T00:11:52.706+0000] {logging_mixin.py:190} INFO - Dag name:crypto_pipeline and current dag run status:running
+[2026-06-18T00:11:52.709+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-06-18T00:11:52.714+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-06-18T00:11:52.717+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', '\n        cd /opt/***/project &&\n        python -m bronze.ingestion.ingest\n        ']
+[2026-06-18T00:11:52.742+0000] {subprocess.py:99} INFO - Output:
+[2026-06-18T00:11:54.038+0000] {subprocess.py:106} INFO - Traceback (most recent call last):
+[2026-06-18T00:11:54.040+0000] {subprocess.py:106} INFO -   File "<frozen runpy>", line 198, in _run_module_as_main
+[2026-06-18T00:11:54.042+0000] {subprocess.py:106} INFO -   File "<frozen runpy>", line 88, in _run_code
+[2026-06-18T00:11:54.044+0000] {subprocess.py:106} INFO -   File "/opt/***/project/bronze/ingestion/ingest.py", line 12, in <module>
+[2026-06-18T00:11:54.046+0000] {subprocess.py:106} INFO -     from utils.minio_client import client
+[2026-06-18T00:11:54.049+0000] {subprocess.py:106} INFO -   File "/opt/***/project/utils/minio_client.py", line 1, in <module>
+[2026-06-18T00:11:54.051+0000] {subprocess.py:106} INFO -     from minio import Minio
+[2026-06-18T00:11:54.052+0000] {subprocess.py:106} INFO - ModuleNotFoundError: No module named 'minio'
+[2026-06-18T00:11:54.111+0000] {subprocess.py:110} INFO - Command exited with return code 1
+[2026-06-18T00:11:54.142+0000] {taskinstance.py:3313} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-18T00:11:54.158+0000] {logging_mixin.py:190} INFO - Task instance in failure state
+[2026-06-18T00:11:54.160+0000] {logging_mixin.py:190} INFO - Task start:2026-06-18 00:11:51.899680+00:00 end:2026-06-18 00:11:54.157148+00:00 duration:2.257468
+[2026-06-18T00:11:54.171+0000] {logging_mixin.py:190} INFO - Task:<Task(BashOperator): bronze_ingestion> dag:<DAG: crypto_pipeline> dagrun:<DagRun crypto_pipeline @ 2026-06-18 00:11:42.692679+00:00: manual__2026-06-18T00:11:42.692679+00:00, state:running, queued_at: 2026-06-18 00:11:42.778182+00:00. externally triggered: True>
+[2026-06-18T00:11:54.172+0000] {logging_mixin.py:190} INFO - Failure caused by Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-18T00:11:54.174+0000] {taskinstance.py:1226} INFO - Marking task as FAILED. dag_id=crypto_pipeline, task_id=bronze_ingestion, run_id=manual__2026-06-18T00:11:42.692679+00:00, execution_date=20260618T001142, start_date=20260618T001151, end_date=20260618T001154
+[2026-06-18T00:11:54.270+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-06-18T00:11:54.273+0000] {standard_task_runner.py:124} ERROR - Failed to execute job 4 for task bronze_ingestion (Bash command failed. The command returned a non-zero exit code 1.; 109)
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py", line 117, in _start_by_fork
+    ret = args.func(args, dag=self.dag)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/cli.py", line 116, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 483, in task_run
+    task_return_code = _run_task_by_selected_method(args, _dag, ti)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 256, in _run_task_by_selected_method
+    return _run_raw_task(args, ti)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/cli/commands/task_command.py", line 341, in _run_raw_task
+    return ti._run_raw_task(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/session.py", line 97, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3006, in _run_raw_task
+    return _run_raw_task(
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 274, in _run_raw_task
+    TaskInstance._execute_task_with_callbacks(
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3161, in _execute_task_with_callbacks
+    result = self._execute_task(context, task_orig)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 3185, in _execute_task
+    return _execute_task(self, context, task_orig)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 768, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 734, in _execute_callable
+    return ExecutionCallableRunner(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/operator_helpers.py", line 252, in run
+    return self.func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 424, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 276, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2026-06-18T00:11:54.309+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 1
+[2026-06-18T00:11:54.374+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-18T00:11:54.385+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
